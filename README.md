@@ -29,7 +29,7 @@ The quiz covers:
 9. SQL - Structured Query Language
 10. OS - Operating System
 
-## Technologies Used
+## Technologies & Concepts Used
 
 * **Python 3**
 * Python built-in `input()`
@@ -44,13 +44,13 @@ The quiz covers:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/python-quiz-game.git
+git clone https://github.com/shweshd/Quiz-Game
 ```
 
 ### 2. Open the project folder
 
 ```bash
-cd python-quiz-game
+cd Quiz-Game
 ```
 
 ### 3. Run the game
@@ -70,7 +70,8 @@ python3 main.py
 When the game starts, it asks whether you want to play:
 
 ```text
-Do you really want to play this??? yes
+Do you really want to play this???
+Type "Yes" in terminal
 ```
 
 Answer the 10 questions by typing your answer.
@@ -126,14 +127,9 @@ This project helped me practice:
 Possible improvements for future versions:
 
 * Add multiple-choice questions
-* Add clickable GUI buttons using Tkinter
 * Randomize the questions
 * Add more questions
-* Add difficulty levels
-* Add a timer
 * Show the correct answer after an incorrect response
-* Store high scores
-* Improve the graphical interface
 
 ## Author
 
