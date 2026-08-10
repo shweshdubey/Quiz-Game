@@ -1,6 +1,6 @@
 # Python Quiz Game
 
-A simple **10-question Python quiz game** built as a beginner project to practice fundamental Python programming concepts.
+A simple **10-question Python quiz game** built as my first project to practice fundamental Python programming concepts.
 
 The quiz asks questions about basic computer science and technology terminology, checks the user's answers, keeps track of the score, and displays the final result.
 
