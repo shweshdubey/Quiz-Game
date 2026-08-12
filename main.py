@@ -102,4 +102,4 @@ else:
 #----------------------------Results--------------------------#
 
 print("You Got " + str(score) + "/10 Questions Correct!!!" )
-print("You Got " + str((score / 10) * 100) + "%.")
+print("That's Make You " + str((score / 10) * 100) + "% Correct In This Quiz")
